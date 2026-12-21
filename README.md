@@ -36,7 +36,7 @@
 
 ## Контакты
 
-**Telegram:** +7 995 502-25-30  
+**Telegram:** [@MaksimPlus](https://t.me/MaksimPlus)  
 **GitHub:** [github.com/DedPihto001](https://github.com/DedPihto001)
 
 В README проектов описаны назначение, стек, функциональность, статус, инструкция запуска и планы развития.
